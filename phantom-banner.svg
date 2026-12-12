@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">DIMS — Developer Dossier</title>
+  <desc id="desc">Original high-contrast red, black, and white developer profile banner.</desc>
+  <defs>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#fff" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#fff" fill-opacity=".26"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="340" fill="#101010"/>
+  <rect width="1200" height="340" fill="url(#grid)"/>
+  <path d="M0 0h470L274 340H0z" fill="#e51b2b"/>
+  <path d="M82 0h122L8 340H0v-14z" fill="#ff3040"/>
+  <path d="M1000 0h200v340H811z" fill="#171717"/>
+  <path d="M1130 0h70v340h-268z" fill="#c91525"/>
+  <path d="M0 288L1200 45v28L0 316z" fill="#fff" fill-opacity=".92"/>
+  <path d="M0 307L1200 64v7L0 328z" fill="#e51b2b"/>
+  <rect x="520" y="46" width="610" height="248" fill="url(#dots)" opacity=".34"/>
+  <g transform="skewX(-9)">
+    <text x="344" y="174" fill="#0b0b0b" font-family="Arial, Helvetica, sans-serif" font-size="98" font-weight="900" letter-spacing="2">DIMS</text>
+    <text x="350" y="168" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="98" font-weight="900" letter-spacing="2">DIMS</text>
+    <text x="357" y="214" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="6">DEVELOPER DOSSIER</text>
+  </g>
+  <g fill="#fff" font-family="Arial, Helvetica, sans-serif" font-weight="700">
+    <text x="52" y="54" font-size="13" letter-spacing="3">PROFILE FILE / 001</text>
+    <text x="52" y="77" font-size="11" letter-spacing="2" opacity=".8">OPERATOR: @ASDDD7</text>
+    <text x="1015" y="277" font-size="12" letter-spacing="2" transform="rotate(-14 1015 277)">LARAVEL / PHP / BUILD</text>
+  </g>
+  <path d="M1117 36l18 31h-36z" fill="#fff"/>
+  <circle cx="1126" cy="52" r="3" fill="#e51b2b"/>
+  <path d="M280 253h132" stroke="#fff" stroke-width="3"/>
+  <path d="M280 263h76" stroke="#fff" stroke-opacity=".65" stroke-width="2"/>
+</svg>
