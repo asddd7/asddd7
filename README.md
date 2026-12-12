@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./phantom-banner.svg" alt="DIMS — Phantom Thief Developer Profile" width="100%" />
+<img src="./phantom-banner.gif" alt="DIMS — Animated Phantom Thief Developer Profile" width="100%" />
 
 ### LARAVEL DEVELOPER · BUILDER OF MYDAILY
 
