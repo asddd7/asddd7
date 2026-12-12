@@ -1,49 +1,69 @@
 <div align="center">
 
-# DIMS
+<img src="./phantom-banner.svg" alt="DIMS — Developer Dossier" width="100%" />
 
-**LARAVEL DEVELOPER — BUILDING MYDAILY**
+### LARAVEL DEVELOPER · BUILDER OF MYDAILY
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=FF1E1E&center=true&vCenter=true&width=760&lines=TAKE+YOUR+HEART.;BUILD.+BREAK.+REBUILD.;CODE+WITH+CONFIDENCE." alt="Animated tagline" />
+*Turning everyday friction into tools that give people more control of their day.*
+
+[![GitHub](https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/asddd7)
+[![MyDaily](https://img.shields.io/badge/FEATURED_PROJECT-ED1C24?style=for-the-badge&logo=github&logoColor=white)](https://github.com/asddd7/mydaily)
 
 </div>
 
 ---
 
-> **CONFIDENTIAL FILE // PLAYER: @asddd7**
->
-> A developer who turns everyday problems into practical digital systems.
-> Current mission: building a productivity app that keeps tasks, finances,
-> reminders, and communication in one place.
+<table>
+<tr>
+<td width="58%" valign="top">
 
-## ◆ ACTIVE MISSIONS
+## `01` // OPERATOR FILE
 
-| Mission | Objective |
-| --- | --- |
-| **MyDaily** | Build a Laravel-based productivity platform |
-| **Automation** | Connect workflows with bots, notifications, and APIs |
-| **Reliability** | Create useful systems with clear structure and maintainable code |
+**Alias:** DIMS  
+**Role:** Laravel Developer  
+**Current focus:** Practical apps, thoughtful automation, and reliable integrations
 
-## ◆ LOADOUT
+I build software to make everyday workflows easier to manage. My main project,
+**MyDaily**, brings tasks, finances, notes, reminders, and messaging integrations
+into one productivity app.
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+</td>
+<td width="42%" valign="top">
 
-## ◆ CURRENTLY EQUIPPED
+## `02` // CURRENT OPERATION
 
-```text
-PHP         ████████████████████░░   90%
-Laravel     ████████████████████░░   90%
-JavaScript  ████████████████░░░░░░   75%
-MySQL       ██████████████████░░░░   82%
-Automation  ███████████████░░░░░░░   70%
-```
+**MYDAILY**
 
-## ◆ PROFILE STATUS
+- Productivity app built with Laravel
+- Task and daily to-do workflows
+- Finance tracking and receipt scanning
+- Notifications and Telegram/WhatsApp bots
+
+[VIEW THE PROJECT →](https://github.com/asddd7/mydaily)
+
+</td>
+</tr>
+</table>
+
+## `03` // EQUIPMENT
+
+<p>
+<img src="https://img.shields.io/badge/LARAVEL-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+<img src="https://img.shields.io/badge/MYSQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/VITE-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+<img src="https://img.shields.io/badge/CLOUDFLARE-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+</p>
+
+## `04` // FIELD NOTES
+
+- **Backend:** Laravel, PHP, MySQL
+- **Frontend:** Blade, JavaScript, Vite
+- **Integrations:** Firebase Cloud Messaging, Cloudflare Workers, Telegram, WhatsApp
+- **Approach:** Build useful features, keep existing data safe, and make systems maintainable
+
+## `05` // ACTIVITY LOG
 
 <div align="center">
 
@@ -53,22 +73,12 @@ Automation  ███████████████░░░░░░░  
 
 </div>
 
-## ◆ SOCIAL LINK
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/asddd7)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_USERNAME)
-[![Website](https://img.shields.io/badge/WEBSITE-FF1E1E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://YOUR-WEBSITE.example)
-
-</div>
-
 ---
 
 <div align="center">
 
-**THE WORLD IS NOT PERFECT. THAT'S WHY IT HAS ROOM FOR US TO IMPROVE IT.**
+**MAKE THE ORDINARY WORK BETTER.**
 
-`CODE` • `CREATE` • `IMPROVE`
+`OBSERVE` &nbsp; / &nbsp; `BUILD` &nbsp; / &nbsp; `REFINE`
 
 </div>
