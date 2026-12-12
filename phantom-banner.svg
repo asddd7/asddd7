@@ -1,35 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-  <title id="title">DIMS — Developer Dossier</title>
-  <desc id="desc">Original high-contrast red, black, and white developer profile banner.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">DIMS — Phantom Thief Developer Profile</title>
+  <desc id="desc">A bold red, black, and ivory developer profile banner with comic-book inspired shapes.</desc>
   <defs>
-    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
-      <path d="M34 0H0V34" fill="none" stroke="#fff" stroke-opacity=".055" stroke-width="1"/>
+    <pattern id="halftone" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="#fff" fill-opacity=".22"/>
     </pattern>
-    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#fff" fill-opacity=".26"/>
+    <pattern id="stripes" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0v14" stroke="#fff" stroke-opacity=".07" stroke-width="5"/>
     </pattern>
   </defs>
-  <rect width="1200" height="340" fill="#101010"/>
-  <rect width="1200" height="340" fill="url(#grid)"/>
-  <path d="M0 0h470L274 340H0z" fill="#e51b2b"/>
-  <path d="M82 0h122L8 340H0v-14z" fill="#ff3040"/>
-  <path d="M1000 0h200v340H811z" fill="#171717"/>
-  <path d="M1130 0h70v340h-268z" fill="#c91525"/>
-  <path d="M0 288L1200 45v28L0 316z" fill="#fff" fill-opacity=".92"/>
-  <path d="M0 307L1200 64v7L0 328z" fill="#e51b2b"/>
-  <rect x="520" y="46" width="610" height="248" fill="url(#dots)" opacity=".34"/>
-  <g transform="skewX(-9)">
-    <text x="344" y="174" fill="#0b0b0b" font-family="Arial, Helvetica, sans-serif" font-size="98" font-weight="900" letter-spacing="2">DIMS</text>
-    <text x="350" y="168" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="98" font-weight="900" letter-spacing="2">DIMS</text>
-    <text x="357" y="214" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="6">DEVELOPER DOSSIER</text>
+  <rect width="1200" height="360" fill="#101014"/>
+  <path d="M0 0h390L180 360H0z" fill="#df1027"/>
+  <path d="M0 0h82L0 150z" fill="#f12a3c"/>
+  <path d="M890 0h310v360H730z" fill="#19191e"/>
+  <path d="M1060 0h140v360H900z" fill="#c80b22"/>
+  <path d="M0 287L1200 30v43L0 330z" fill="#f5f0e8"/>
+  <path d="M0 318L1200 61v12L0 350z" fill="#f20d2c"/>
+  <path d="M500 44h530v245H500z" fill="url(#halftone)"/>
+  <path d="M0 0h420L205 360H0z" fill="url(#stripes)"/>
+  <g transform="skewX(-10)">
+    <text x="326" y="179" fill="#050507" font-family="Arial, Helvetica, sans-serif" font-size="104" font-weight="900" letter-spacing="1">DIMS</text>
+    <text x="336" y="171" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="104" font-weight="900" letter-spacing="1">DIMS</text>
+    <path d="M344 192h376" stroke="#ed102d" stroke-width="7"/>
+    <text x="348" y="230" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="5">DEVELOPER PROFILE</text>
   </g>
   <g fill="#fff" font-family="Arial, Helvetica, sans-serif" font-weight="700">
-    <text x="52" y="54" font-size="13" letter-spacing="3">PROFILE FILE / 001</text>
-    <text x="52" y="77" font-size="11" letter-spacing="2" opacity=".8">OPERATOR: @ASDDD7</text>
-    <text x="1015" y="277" font-size="12" letter-spacing="2" transform="rotate(-14 1015 277)">LARAVEL / PHP / BUILD</text>
+    <text x="48" y="48" font-size="13" letter-spacing="3">PHANTOM FILE / 001</text>
+    <text x="48" y="72" font-size="11" letter-spacing="2" opacity=".82">CODENAME: @ASDDD7</text>
+    <text x="1002" y="284" font-size="12" letter-spacing="2" transform="rotate(-13 1002 284)">LARAVEL / PHP / BUILD</text>
   </g>
-  <path d="M1117 36l18 31h-36z" fill="#fff"/>
-  <circle cx="1126" cy="52" r="3" fill="#e51b2b"/>
-  <path d="M280 253h132" stroke="#fff" stroke-width="3"/>
-  <path d="M280 263h76" stroke="#fff" stroke-opacity=".65" stroke-width="2"/>
+  <path d="M1115 36l20 35h-40z" fill="#fff"/>
+  <circle cx="1115" cy="61" r="4" fill="#e10e2a"/>
+  <path d="M271 250h124" stroke="#fff" stroke-width="3"/>
+  <path d="M271 261h72" stroke="#fff" stroke-opacity=".6" stroke-width="2"/>
+  <path d="M840 85l14 25 28 4-20 19 5 27-25-13-25 13 5-27-20-19 28-4z" fill="#ed102d" stroke="#fff" stroke-width="2"/>
 </svg>

@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="./phantom-banner.svg" alt="DIMS — Developer Dossier" width="100%" />
+<img src="./phantom-banner.svg" alt="DIMS — Phantom Thief Developer Profile" width="100%" />
 
 ### LARAVEL DEVELOPER · BUILDER OF MYDAILY
 
 *Turning everyday friction into tools that give people more control of their day.*
 
 [![GitHub](https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/asddd7)
-[![MyDaily](https://img.shields.io/badge/FEATURED_PROJECT-ED1C24?style=for-the-badge&logo=github&logoColor=white)](https://github.com/asddd7/mydaily)
+[![MyDaily](https://img.shields.io/badge/FEATURED_PROJECT-E60023?style=for-the-badge&logo=github&logoColor=white)](https://github.com/asddd7/mydaily)
 
 </div>
 
@@ -15,11 +15,11 @@
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="55%" valign="top">
 
-## `01` // OPERATOR FILE
+## `01` // THE OPERATOR
 
-**Alias:** DIMS  
+**Codename:** DIMS  
 **Role:** Laravel Developer  
 **Current focus:** Practical apps, thoughtful automation, and reliable integrations
 
@@ -28,18 +28,19 @@ I build software to make everyday workflows easier to manage. My main project,
 into one productivity app.
 
 </td>
-<td width="42%" valign="top">
+<td width="45%" valign="top">
 
-## `02` // CURRENT OPERATION
+## `02` // CURRENT MISSION
 
-**MYDAILY**
+### MYDAILY
 
-- Productivity app built with Laravel
+A Laravel productivity app for bringing the moving parts of a day into one place.
+
 - Task and daily to-do workflows
 - Finance tracking and receipt scanning
 - Notifications and Telegram/WhatsApp bots
 
-[VIEW THE PROJECT →](https://github.com/asddd7/mydaily)
+[**OPEN PROJECT →**](https://github.com/asddd7/mydaily)
 
 </td>
 </tr>
@@ -58,10 +59,12 @@ into one productivity app.
 
 ## `04` // FIELD NOTES
 
-- **Backend:** Laravel, PHP, MySQL
-- **Frontend:** Blade, JavaScript, Vite
-- **Integrations:** Firebase Cloud Messaging, Cloudflare Workers, Telegram, WhatsApp
-- **Approach:** Build useful features, keep existing data safe, and make systems maintainable
+| Area | Tools and focus |
+| --- | --- |
+| Backend | Laravel, PHP, MySQL |
+| Frontend | Blade, JavaScript, Vite |
+| Integrations | Firebase Cloud Messaging, Cloudflare Workers, Telegram, WhatsApp |
+| Approach | Useful features, safe data changes, maintainable systems |
 
 ## `05` // ACTIVITY LOG
 
