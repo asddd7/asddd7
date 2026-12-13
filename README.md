@@ -5,8 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=900&color=E60012&center=true&vCenter=true&width=640&lines=Phantom+Thief+of+Messy+Code.;Stealing+bugs.+Shipping+features.;Your+deadline+has+been+noticed." alt="typing tagline" />
 
 <br/>
-
-**[🎭 MyDaily: Live Hideout](https://mydaily.infinityfreeapp.com)** • **[🗝️ Palaces](#️-palaces-projects)** • **[🃏 Skill Cards](#-skill-cards)** • **[📊 Mementos](#-mementos-activity)**
+**[🗝️ Palaces](#️-palaces-projects)** • **[🃏 Skill Cards](#-skill-cards)** • **[📊 Mementos](#-mementos-activity)**
 
 </div>
 
