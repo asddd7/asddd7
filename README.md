@@ -5,6 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=900&color=E60012&center=true&vCenter=true&width=640&lines=Phantom+Thief+of+Messy+Code.;Stealing+bugs.+Shipping+features.;Your+deadline+has+been+noticed." alt="typing tagline" />
 
 <br/>
+
 **[🗝️ Palaces](#️-palaces-projects)** • **[🃏 Skill Cards](#-skill-cards)** • **[📊 Mementos](#-mementos-activity)**
 
 </div>
