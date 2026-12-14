@@ -36,7 +36,7 @@
 | **Arcana** | 🃏 The Fool, a wildcard who can slot into many stacks |
 | **Role** | Developer, building web apps and chat bots |
 | **Palace** | [MyDaily](https://github.com/asddd7/mydaily), my personal planner |
-| **Hideout** | Indonesia |
+| **Hideout** | [Discord](https://discord.gg/m27s4YBn) |
 | **Weakness** | Deadlines and missing semicolons |
 | **Treasure** | Clean code that actually ships |
 
