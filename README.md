@@ -55,14 +55,6 @@
   <img src="https://img.shields.io/badge/WhatsApp-Navigator-FFFFFF?style=for-the-badge&logo=whatsapp&logoColor=E60012&labelColor=000000" alt="WhatsApp" />
 </p>
 
-| Skill | Element | What I use it for |
-| --- | --- | --- |
-| **Laravel + PHP** | 🔥 Fire | Backend core, Blade views, sessions, migrations |
-| **MySQL** | ❄️ Ice | Keeping data safe and structured |
-| **Python** | 🌪️ Wind | Automation and generators (even this banner) |
-| **Cloudflare Workers** | ⚡ Electric | Scheduled reminders and webhooks at the edge |
-| **FCM / Telegram / WhatsApp** | ✨ Almighty | Calling cards and Navigator bots |
-
 ## ♟ Palaces (Projects)
 
 ### ♠ MyDaily: The Phantom Planner
