@@ -17,7 +17,7 @@
 ║                                                                    ║
 ║   To the Hearts of Messy Code,                                     ║
 ║                                                                    ║
-║   We have noticed your tangled logic, your unhandled errors,      ║
+║   We have noticed your tangled logic, your unhandled errors,       ║
 ║   and your forgotten semicolons.                                   ║
 ║   We will steal them, and leave behind clean features.             ║
 ║                                                                    ║
