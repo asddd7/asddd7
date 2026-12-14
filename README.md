@@ -35,7 +35,7 @@
 | **Codename** | `asddd7` |
 | **Arcana** | 🃏 The Fool, a wildcard who can slot into many stacks |
 | **Role** | Developer, building web apps and chat bots |
-| **Palace** | [MyDaily](https://github.com/asddd7/mydaily), my personal planner |
+| **Palace** | [Email me](mailto:adipatisuryadimyati@gmail.com), my personal planner |
 | **Hideout** | [Discord](https://discord.gg/m27s4YBn) |
 | **Weakness** | Deadlines and missing semicolons |
 | **Treasure** | Clean code that actually ships |
@@ -80,8 +80,7 @@ A personal planner built on **Laravel 13**: recurring tasks, daily to-dos, finan
 | Push notifications | **Calling Cards** |
 | WhatsApp bot / Telegram bot | **Morgana** / **Oracle** |
 
-[![Enter the Palace](https://img.shields.io/badge/ENTER_THE_PALACE-LIVE_HIDEOUT-E60012?style=for-the-badge&labelColor=000000)](https://mydaily.infinityfreeapp.com)
-[![Steal the Source](https://img.shields.io/badge/STEAL_THE_SOURCE-GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=E60012&labelColor=000000)](https://github.com/asddd7/mydaily)
+[![Email me](https://img.shields.io/badge/CONTACT-BY_EMAIL-E60012?style=for-the-badge&labelColor=000000)](mailto:adipatisuryadimyati@gmail.com)
 
 ## 📊 Mementos (Activity)
 
