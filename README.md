@@ -1,31 +1,31 @@
 <div align="center">
 
-<img src="phantom-banner.gif" alt="asddd7 phantom banner" width="100%" />
+<img src="phantom-banner.gif" alt="asddd7 — Phantom Thief developer banner" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=900&color=E60012&center=true&vCenter=true&width=640&lines=Phantom+Thief+of+Messy+Code.;Stealing+bugs.+Shipping+features.;Your+deadline+has+been+noticed." alt="typing tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=900&color=E60012&center=true&vCenter=true&width=640&lines=Phantom+Thief+of+Messy+Code.;Stealing+bugs.+Shipping+features.;Your+deadline+has+been+noticed." alt="Typing tagline" />
 
 <br/>
 
-**[🗝️ Palaces](#️-palaces-projects)** • **[🃏 Skill Cards](#-skill-cards)** • **[📊 Mementos](#-mementos-activity)**
+**[♟ Palaces](#-palaces-projects)** · **[🃏 Skill Cards](#-skill-cards)** · **[📊 Mementos](#-mementos-activity)**
 
 </div>
 
 ---
 
 ```
-╔══════════════════════════════════════════════════════════╗
-║                                                          ║
-║   To the Hearts of Messy Code,                           ║
-║                                                          ║
-║   We have noticed your tangled logic, your unhandled     ║
-║   errors, and your forgotten semicolons.                 ║
-║   We will steal them, and leave behind clean features.   ║
-║                                                          ║
-║   Expect us at the next commit.                          ║
-║                                                          ║
-║                        — asddd7, Phantom Thief  ♠        ║
-║                                                          ║
-╚══════════════════════════════════════════════════════════╝
+╔════════════════════════════════════════════════════════════════════╗
+║                                                                    ║
+║   To the Hearts of Messy Code,                                     ║
+║                                                                    ║
+║   We have noticed your tangled logic, your unhandled errors,      ║
+║   and your forgotten semicolons.                                   ║
+║   We will steal them, and leave behind clean features.             ║
+║                                                                    ║
+║   Expect us at the next commit.                                    ║
+║                                                                    ║
+║                         — asddd7, Phantom Thief ♠                  ║
+║                                                                    ║
+╚════════════════════════════════════════════════════════════════════╝
 ```
 
 ## 🎭 Thief Profile
@@ -63,7 +63,7 @@
 | **Cloudflare Workers** | ⚡ Electric | Scheduled reminders and webhooks at the edge |
 | **FCM / Telegram / WhatsApp** | ✨ Almighty | Calling cards and Navigator bots |
 
-## 🗝️ Palaces (Projects)
+## ♟ Palaces (Projects)
 
 ### ♠ MyDaily: The Phantom Planner
 
@@ -98,15 +98,15 @@ A personal planner built on **Laravel 13**: recurring tasks, daily to-dos, finan
 
 Want to team up, or send a Calling Card?
 
-- 🐙 Open an issue or follow me here on [GitHub](https://github.com/asddd7)
+- 🐈 Open an issue or follow me here on [GitHub](https://github.com/asddd7)
 - 🎭 Visit the live hideout at [MyDaily](https://mydaily.infinityfreeapp.com)
 
 ---
 
 <div align="center">
 
-**♠   Take your time. We'll handle the deadlines.   ♠**
+**♠ Take your time. We'll handle the deadlines. ♠**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E60012,100:000000&height=100&section=footer" alt="footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E60012,100:000000&height=100&section=footer" alt="Footer" width="100%" />
 
 </div>

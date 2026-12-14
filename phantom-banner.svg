@@ -1,37 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">DIMS — Phantom Thief Developer Profile</title>
-  <desc id="desc">A bold red, black, and ivory developer profile banner with comic-book inspired shapes.</desc>
+  <title id="title">asddd7 — Phantom Thief Developer Profile</title>
+  <desc id="desc">A red, black, and ivory comic-inspired developer banner with a bold asddd7 wordmark.</desc>
   <defs>
-    <pattern id="halftone" width="12" height="12" patternUnits="userSpaceOnUse">
-      <circle cx="3" cy="3" r="1.6" fill="#fff" fill-opacity=".22"/>
-    </pattern>
-    <pattern id="stripes" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <path d="M0 0v14" stroke="#fff" stroke-opacity=".07" stroke-width="5"/>
-    </pattern>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.7" fill="#fff" opacity=".26"/></pattern>
+    <pattern id="slashes" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0v18" stroke="#fff" stroke-width="6" opacity=".07"/></pattern>
   </defs>
   <rect width="1200" height="360" fill="#101014"/>
-  <path d="M0 0h390L180 360H0z" fill="#df1027"/>
-  <path d="M0 0h82L0 150z" fill="#f12a3c"/>
-  <path d="M890 0h310v360H730z" fill="#19191e"/>
-  <path d="M1060 0h140v360H900z" fill="#c80b22"/>
-  <path d="M0 287L1200 30v43L0 330z" fill="#f5f0e8"/>
-  <path d="M0 318L1200 61v12L0 350z" fill="#f20d2c"/>
-  <path d="M500 44h530v245H500z" fill="url(#halftone)"/>
-  <path d="M0 0h420L205 360H0z" fill="url(#stripes)"/>
-  <g transform="skewX(-10)">
-    <text x="326" y="179" fill="#050507" font-family="Arial, Helvetica, sans-serif" font-size="104" font-weight="900" letter-spacing="1">DIMS</text>
-    <text x="336" y="171" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="104" font-weight="900" letter-spacing="1">DIMS</text>
-    <path d="M344 192h376" stroke="#ed102d" stroke-width="7"/>
-    <text x="348" y="230" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="5">DEVELOPER PROFILE</text>
+  <path d="M0 0h390L170 360H0z" fill="#e60021"/><path d="M0 0h95L0 160z" fill="#ff2542"/>
+  <path d="M900 0h300v360H720z" fill="#1b1b20"/><path d="M1080 0h120v360H900z" fill="#c90020"/>
+  <path d="M0 286L1200 28v44L0 330z" fill="#fff9f0"/><path d="M0 318L1200 61v13L0 350z" fill="#f01432"/>
+  <path d="M500 38h540v250H500z" fill="url(#dots)"/><path d="M0 0h420L205 360H0z" fill="url(#slashes)"/>
+  <g transform="skewX(-9)">
+    <text x="310" y="183" fill="#050507" font-family="Arial Black,Arial,sans-serif" font-size="105" font-weight="900" letter-spacing="-3">asddd7</text>
+    <text x="320" y="174" fill="#fff" font-family="Arial Black,Arial,sans-serif" font-size="105" font-weight="900" letter-spacing="-3">asddd7</text>
+    <path d="M326 198h440" stroke="#e60021" stroke-width="8"/>
+    <text x="332" y="239" fill="#fff" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="5">PHANTOM THIEF / DEVELOPER</text>
   </g>
-  <g fill="#fff" font-family="Arial, Helvetica, sans-serif" font-weight="700">
-    <text x="48" y="48" font-size="13" letter-spacing="3">PHANTOM FILE / 001</text>
-    <text x="48" y="72" font-size="11" letter-spacing="2" opacity=".82">CODENAME: @ASDDD7</text>
-    <text x="1002" y="284" font-size="12" letter-spacing="2" transform="rotate(-13 1002 284)">LARAVEL / PHP / BUILD</text>
-  </g>
-  <path d="M1115 36l20 35h-40z" fill="#fff"/>
-  <circle cx="1115" cy="61" r="4" fill="#e10e2a"/>
-  <path d="M271 250h124" stroke="#fff" stroke-width="3"/>
-  <path d="M271 261h72" stroke="#fff" stroke-opacity=".6" stroke-width="2"/>
-  <path d="M840 85l14 25 28 4-20 19 5 27-25-13-25 13 5-27-20-19 28-4z" fill="#ed102d" stroke="#fff" stroke-width="2"/>
+  <g fill="#fff" font-family="Arial,sans-serif" font-weight="700"><text x="48" y="46" font-size="13" letter-spacing="3">PHANTOM FILE / 001</text><text x="48" y="70" font-size="11" letter-spacing="2" opacity=".85">CODENAME: @ASDDD7</text><text x="1008" y="284" font-size="12" letter-spacing="2" transform="rotate(-13 1008 284)">LARAVEL / PHP / BUILD</text></g>
+  <path d="M271 250h124" stroke="#fff" stroke-width="3"/><path d="M271 261h72" stroke="#fff" stroke-opacity=".6" stroke-width="2"/>
+  <path d="M850 82l15 27 30 5-22 20 6 29-27-14-27 14 5-29-21-20 30-5z" fill="#ed102d" stroke="#fff" stroke-width="2"/>
+  <path d="M1115 36l20 35h-40z" fill="#fff"/><circle cx="1115" cy="61" r="4" fill="#e10e2a"/>
 </svg>

@@ -48,10 +48,10 @@ for frame in range(FRAMES):
     d.polygon([(slash_x, 0), (slash_x + 34, 0), (slash_x - 110, 250), (slash_x - 144, 250)], fill="#ff394c")
 
     # Shadow and title.
-    d.text((330, 69), "DIMS", font=font_bold, fill="#050507", stroke_width=1)
-    d.text((340, 61), "DIMS", font=font_bold, fill="#ffffff", stroke_width=1)
-    d.line((344, 193, 720, 193), fill="#ed102d", width=7)
-    d.text((348, 268), "DEVELOPER PROFILE", font=font_label, fill="#ffffff", stroke_width=0)
+    d.text((286, 69), "asddd7", font=font_bold, fill="#050507", stroke_width=1)
+    d.text((296, 61), "asddd7", font=font_bold, fill="#ffffff", stroke_width=1)
+    d.line((310, 193, 770, 193), fill="#ed102d", width=7)
+    d.text((314, 268), "PHANTOM THIEF / DEVELOPER", font=font_label, fill="#ffffff", stroke_width=0)
 
     d.text((48, 34), "PHANTOM FILE / 001", font=font_small, fill="#ffffff")
     d.text((48, 58), "CODENAME: @ASDDD7", font=font_tiny, fill="#dedade")
