@@ -99,7 +99,7 @@ A personal planner built on **Laravel 13**: recurring tasks, daily to-dos, finan
 Want to team up, or send a Calling Card?
 
 - 🐈 Open an issue or follow me here on [GitHub](https://github.com/asddd7)
-- 🎭 Visit the live hideout at [MyDaily](https://mydaily.infinityfreeapp.com)
+- 🎭 Visit the live hideout at [Discord](https://discord.gg/m27s4YBn)
 
 ---
 
