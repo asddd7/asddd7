@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Phantom thief skill card</title>
+  <path fill="#e60021" d="M15 2h41v51H15z" transform="rotate(8 35 27)"/>
+  <path fill="#101014" d="M11 7h41v51H11z" transform="rotate(-7 31 32)"/>
+  <path fill="#fff9f0" d="M16 12h31v40H16z" transform="rotate(-7 31 32)"/>
+  <path fill="#e60021" d="m30 18 4 8 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1z"/>
+  <path fill="none" stroke="#101014" stroke-width="2" d="M19 47h23"/>
+</svg>

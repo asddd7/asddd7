@@ -6,7 +6,7 @@
 
 <br/>
 
-**[♟ Palaces](#-palaces-projects)** · **[🃏 Skill Cards](#-skill-cards)** · **[📊 Mementos](#-mementos-activity)**
+**[♟ Palaces](#-palaces-projects)** · **[Skill Cards](#-skill-cards)** · **[📊 Mementos](#-mementos-activity)**
 
 </div>
 
@@ -28,19 +28,19 @@
 ╚════════════════════════════════════════════════════════════════════╝
 ```
 
-## 🎭 Thief Profile
+## <img src="phantom-mask.svg" width="28" height="28" alt="Phantom Thief mask" /> Thief Profile
 
 | | |
 | --- | --- |
 | **Codename** | `asddd7` |
-| **Arcana** | 🃏 The Fool, a wildcard who can slot into many stacks |
+| **Arcana** | The Fool, a wildcard who can slot into many stacks |
 | **Role** | Developer, building web apps and chat bots |
 | **Palace** | [Email me](mailto:adipatisuryadimyati@gmail.com), my personal planner |
 | **Hideout** | [Discord](https://discord.gg/m27s4YBn) |
 | **Weakness** | Deadlines and missing semicolons |
 | **Treasure** | Clean code that actually ships |
 
-## 🃏 Skill Cards
+## <img src="skill-card.svg" width="28" height="28" alt="Skill card" /> Skill Cards
 
 <p>
   <img src="https://img.shields.io/badge/Laravel-Fire-E60012?style=for-the-badge&logo=laravel&logoColor=white&labelColor=000000" alt="Laravel" />
