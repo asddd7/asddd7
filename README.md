@@ -43,17 +43,19 @@
 ## <img src="skill-card.svg" width="28" height="28" alt="Skill card" /> Skill Cards
 
 <p>
-  <img src="https://img.shields.io/badge/Laravel-Fire-E60012?style=for-the-badge&logo=laravel&logoColor=white&labelColor=000000" alt="Laravel" />
+  <img src="https://img.shields.io/badge/Laravel-E60012?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />&nbsp;<img src="element-fire.svg" width="24" height="24" alt="Fire element" />
   <img src="https://img.shields.io/badge/PHP-Backend-E60012?style=for-the-badge&logo=php&logoColor=white&labelColor=000000" alt="PHP" />
-  <img src="https://img.shields.io/badge/MySQL-Ice-E60012?style=for-the-badge&logo=mysql&logoColor=white&labelColor=000000" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Python-Wind-E60012?style=for-the-badge&logo=python&logoColor=white&labelColor=000000" alt="Python" />
+  <img src="https://img.shields.io/badge/MySQL-E60012?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />&nbsp;<img src="element-snowflake.svg" width="24" height="24" alt="Ice element" />
+  <img src="https://img.shields.io/badge/Python-E60012?style=for-the-badge&logo=python&logoColor=white" alt="Python" />&nbsp;<img src="element-wind.svg" width="24" height="24" alt="Wind element" />
   <img src="https://img.shields.io/badge/Vite-Assets-E60012?style=for-the-badge&logo=vite&logoColor=white&labelColor=000000" alt="Vite" />
   <br/>
-  <img src="https://img.shields.io/badge/Cloudflare-Electric-FFFFFF?style=for-the-badge&logo=cloudflare&logoColor=E60012&labelColor=000000" alt="Cloudflare Workers" />
+  <img src="https://img.shields.io/badge/Cloudflare-E60012?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />&nbsp;<img src="element-bolt.svg" width="24" height="24" alt="Electric element" />
   <img src="https://img.shields.io/badge/FCM-Push-FFFFFF?style=for-the-badge&logo=firebase&logoColor=E60012&labelColor=000000" alt="Firebase Cloud Messaging" />
   <img src="https://img.shields.io/badge/Telegram-Navigator-FFFFFF?style=for-the-badge&logo=telegram&logoColor=E60012&labelColor=000000" alt="Telegram" />
   <img src="https://img.shields.io/badge/WhatsApp-Navigator-FFFFFF?style=for-the-badge&logo=whatsapp&logoColor=E60012&labelColor=000000" alt="WhatsApp" />
 </p>
+
+Element icons adapted from [Font Awesome Free 6.7.2](https://fontawesome.com/license/free), CC BY 4.0.
 
 ## ♟ Palaces (Projects)
 
