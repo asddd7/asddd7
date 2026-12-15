@@ -61,18 +61,23 @@ Element icons adapted from [Font Awesome Free 6.7.2](https://fontawesome.com/lic
 
 ### ♠ MyDaily: The Phantom Planner
 
+[View repository](https://github.com/asddd7/mydaily)
+
 > *"Your chaos has been noticed. We will steal it and turn it into a tidy, color-coded schedule."*
 
-A personal planner built on **Laravel 13**: recurring tasks, daily to-dos, finance tracking with receipt OCR, notes, a file manager, push notifications, and two chat bots.
+A personal planner built on **Laravel 13** for recurring tasks and daily to-dos, finance tracking with browser-based receipt OCR, notes, file management, and calendar tools.
 
-| Palace Room | Codename |
-| --- | --- |
-| Tasks + Daily To-do | **Heists** |
-| Finance + receipt scanning | **Treasure Vault** |
-| Notes | **Thieves' Log** |
-| Files | **The Stash** |
-| Push notifications | **Calling Cards** |
-| WhatsApp bot / Telegram bot | **Morgana** / **Oracle** |
+**Highlights:** task and to-do reminders, browser push notifications, and WhatsApp and Telegram bot integrations.
+
+### ♦ DIMTOPUP: Game Top-Up Platform
+
+[View repository](https://github.com/asddd7/topup)
+
+A **Laravel 13** platform for game catalogs, top-up items and bundles, promotions, checkout, payments, and automated order fulfillment.
+
+**Highlights:** guest and account checkout, Midtrans Snap payments, MooGold and Ditusi fulfillment, plus an admin dashboard for games, stock, orders, payments, and promotions.
+
+**Stack:** PHP 8.3+, Laravel 13, MySQL, Sanctum, Bootstrap 5, and Vite.
 
 [![Email me](https://img.shields.io/badge/CONTACT-BY_EMAIL-E60012?style=for-the-badge&labelColor=000000)](mailto:adipatisuryadimyati@gmail.com)
 
