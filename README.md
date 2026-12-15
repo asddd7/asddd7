@@ -12,21 +12,24 @@
 
 ---
 
-```
-╔════════════════════════════════════════════════════════════════════╗
-║                                                                    ║
-║   To the Hearts of Messy Code,                                     ║
-║                                                                    ║
-║   We have noticed your tangled logic, your unhandled errors,       ║
-║   and your forgotten semicolons.                                   ║
-║   We will steal them, and leave behind clean features.             ║
-║                                                                    ║
-║   Expect us at the next commit.                                    ║
-║                                                                    ║
-║                         — asddd7, Phantom Thief ♠                  ║
-║                                                                    ║
-╚════════════════════════════════════════════════════════════════════╝
-```
+<div align="center">
+
+<table>
+<tr><td align="center">
+
+<strong>To the Hearts of Messy Code,</strong>
+
+We have noticed your tangled logic, your unhandled errors, and your forgotten semicolons.<br/>
+We will steal them, and leave behind clean features.
+
+<strong>Expect us at the next commit.</strong>
+
+<em>asddd7 | Phantom Thief</em>
+
+</td></tr>
+</table>
+
+</div>
 
 ## <img src="phantom-mask.svg" width="28" height="28" alt="Phantom Thief mask" /> Thief Profile
 
