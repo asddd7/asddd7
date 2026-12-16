@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="phantom-banner.gif" alt="asddd7 — Phantom Thief developer banner" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=900&color=E60012&center=true&vCenter=true&width=640&lines=Phantom+Thief+of+Messy+Code.;Stealing+bugs.+Shipping+features.;Your+deadline+has+been+noticed." alt="Typing tagline" />
+<img src="phantom-banner.gif" alt="ASDDD7 software developer banner" width="100%" />
 
 <br/>
 
